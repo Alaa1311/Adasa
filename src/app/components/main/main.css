@@ -1,0 +1,43 @@
+.hero {
+    background-color: #0A0A0A;
+
+    .hero-title {
+        font-size: clamp(40px, 6vw, 60px);
+        font-weight: 400;
+
+        span {
+            background: linear-gradient(90deg, #FFB000, #E85C00);
+            background-clip: text;
+
+            color: transparent;
+        }
+    }
+
+    .hero-description {
+        font-size: clamp(20px, 3.2vw, 20px);
+        color: #797674;
+
+    }
+
+
+    
+   
+}
+
+.grid-background {
+    background-color: #0b0b0b;
+
+    background-image:
+        linear-gradient(#ffffff0d 1px, transparent 1px),
+        linear-gradient(90deg, #ffffff0d 1px, transparent 1px),
+        radial-gradient(
+            ellipse at 30% 40%,
+            #ff66001a,
+            transparent 60%
+        );
+
+    background-size:
+        60px 60px,
+        60px 60px,
+        100% 100%;
+}

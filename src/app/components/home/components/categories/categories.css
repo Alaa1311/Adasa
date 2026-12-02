@@ -1,0 +1,102 @@
+
+.categories-section {
+    background-color: #121212;
+
+    .section-title {
+        font-size: clamp(32px, 5vw, 60px);
+    }
+
+    .section-description {
+        color: #a3a3a3;
+        font-size: 18px;
+    }
+
+    .section-badge {
+        background-color: #ff66001a;
+        border: 1px solid #ff66004d;
+        color: #ff6600;
+        padding: 8px 18px;
+        border-radius: 50px;
+    }
+
+    .dot {
+        width: 8px;
+        height: 8px;
+        background-color: #ff6600;
+        border-radius: 50%;
+    }
+
+    .small-dot {
+        width: 6px;
+        height: 6px;
+        opacity: 0.5;
+    }
+
+    .category-card {
+        background-color: #171717;
+        border: 1px solid #292929;
+        border-radius: 18px;
+        padding: 25px;
+        min-height: 175px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        .category-icon {
+            width: 50px;
+            height: 50px;
+            background-color: #ff66001a;
+            border: 1px solid #ff660033;
+            border-radius: 13px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            color: #ff6600;
+            font-size: 23px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+
+        h5 {
+            color: white;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #737373;
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .category-arrow {
+            position: absolute;
+            left: 25px;
+            top: 35px;
+            color: #ff6600;
+            opacity: 0;
+            transform: translateX(8px);
+            transition: all 0.3s ease;
+        }
+
+        &:hover {
+            border-color: #ff6600;
+            background-color: #ff66000a;
+        }
+
+        &:hover .category-icon {
+            background-color: #ff6600;
+            color: white;
+        }
+
+        &:hover .category-arrow {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        &:hover h5 {
+            color: #ff6600;
+        }
+    }
+}

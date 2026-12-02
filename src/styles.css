@@ -1,1 +1,43 @@
-/* You can add global styles to this file, and also import other style files */
+.ngx-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.ngx-pagination li {
+    border-radius: 12px !important;
+}
+
+.ngx-pagination a,
+.ngx-pagination .current,
+.ngx-pagination .disabled {
+    width: 45px;
+    height: 45px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px !important;
+    background-color: #171717;
+    color: #a3a3a3 !important;
+    border: 1px solid #292929;
+    transition: all 0.3s ease;
+}
+
+.ngx-pagination .current {
+    background: linear-gradient(90deg, #ff6600, #ff4500) !important;
+    color: white !important;
+    border-color: transparent;
+}
+
+.ngx-pagination a:hover {
+    background: #292929 !important;
+    color: #ff6500 !important;
+    border-color: #ff6500;
+}
+
+.ngx-pagination .disabled {
+    opacity: 0.4;
+}

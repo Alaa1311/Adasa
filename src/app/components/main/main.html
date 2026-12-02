@@ -1,0 +1,26 @@
+<section class="hero text-center  grid-background" dir="rtl">
+  <div class="container  p-5">
+ 
+    <app-button>
+      <span class="mx-3">{{badge()}}</span></app-button>
+   
+    <!-- Main Heading -->
+    <h1 class="hero-title fw-bold text-white my-3">
+     {{title()}}<span>
+        {{highlight()}}
+        
+     </span>
+      @if (subtitle()) {
+        <br>
+        {{subtitle()}}
+      }
+    </h1>
+
+    <!-- Description -->
+    <p class="hero-description mx-auto col-8">
+         {{description()}}
+    </p>
+ <ng-content></ng-content>
+   
+  </div>
+</section>

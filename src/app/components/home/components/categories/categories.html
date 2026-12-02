@@ -1,0 +1,55 @@
+
+<section class="categories-section py-5" dir="rtl">
+
+  <div class="container">
+
+    <!-- Section Header -->
+    <div class="text-center mb-5">
+
+      <div class=" d-inline-flex align-items-center gap-2">
+        <app-button>
+    <span class="px-3 "> التصنيفات</span></app-button>
+      </div>
+
+      <h2 class="section-title text-white fw-bold my-4">
+        استكشف حسب الموضوع
+      </h2>
+
+      <p class="section-description">
+        اعثر على محتوى مصمم حسب اهتماماتك
+      </p>
+
+    </div>
+
+    <!-- Categories Cards -->
+    <div class="row g-4">
+
+      @for (c of categories; track c.id) {
+
+        <div class="col-12 col-sm-6 col-lg-3">
+
+          <div class="category-card h-100 position-relative">
+
+            <div class="category-icon">
+              <i [class]="c.icon"></i>
+            </div>
+
+            <h5>{{c.name}}</h5>
+
+            <p>{{c.count}} مقالة</p>
+
+            <span class="category-arrow">
+              <i class="fa-solid fa-arrow-left"></i>
+            </span>
+
+          </div>
+
+        </div>
+
+      }
+
+    </div>
+
+  </div>
+
+</section>

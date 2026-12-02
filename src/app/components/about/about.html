@@ -1,0 +1,188 @@
+<section class="hero text-center" dir="rtl">
+
+  <app-main badge="من نحن" title="مهمتنا هي" highlight="الإعلام والإلهام"
+    description="مدونة متخصصة في فن التصوير الفوتوغرافي، نشارك معكم أسرار المحترفين ونصائح عملية لتطوير مهاراتكم. نحن شغوفون بمشاركة المعرفة ومساعدة المصورين على تنمية مهاراتهم من خلال محتوى عالي الجودة.">
+
+
+    <!-- Statistics -->
+
+    <div class="container mt-5">
+
+      <div class="row justify-content-center g-3 hero-stats">
+
+        <app-stat-card class="col-6 col-md-3 col-lg-2" icon="fa-solid fa-users" value="+2مليون" label="قارئ شهرياً">
+        </app-stat-card>
+
+        <app-stat-card class="col-6 col-md-3 col-lg-2" icon="fa-regular fa-newspaper" value="+500" label="مقالة منشورة">
+        </app-stat-card>
+
+        <app-stat-card class="col-6 col-md-3 col-lg-2" icon="fa-solid fa-pen-nib" value="+50" label="كاتب خبير">
+        </app-stat-card>
+
+        <app-stat-card class="col-6 col-md-3 col-lg-2" icon="fa-solid fa-book-open" value="+15" label="تصنيف">
+        </app-stat-card>
+
+      </div>
+
+    </div>
+
+  </app-main>
+
+</section>
+
+
+
+<section class="values-section py-5" dir="rtl">
+
+  <div class="container">
+
+    <!-- Section Header -->
+    <div class="section-header text-center mb-5">
+
+      <h2 class="section-title">قيمنا</h2>
+
+      <p>المبادئ التي توجه كل ما نقوم بإنشائه</p>
+
+    </div>
+
+    <!-- Cards -->
+    <div class="row g-4 col-12">
+
+      <app-stat-card class="col-12 col-sm-6 col-lg-3 value-card" icon="fa-solid fa-bullseye" value="الجودة أولاً"
+        label="محتوى مدروس ومكتوب بخبرة">
+      </app-stat-card>
+
+      <app-stat-card class="col-12 col-sm-6 col-lg-3 value-card" icon="fa-solid fa-bolt" value="تركيز عملي"
+        label="أمثلة واقعية يمكنك تطبيقها اليوم">
+      </app-stat-card>
+
+      <app-stat-card class="col-12 col-sm-6 col-lg-3 value-card" icon="fa-solid fa-handshake" value="المجتمع"
+        label="تعلم مع آلاف المصورين">
+      </app-stat-card>
+
+      <app-stat-card class="col-12 col-sm-6 col-lg-3 value-card" icon="fa-solid fa-arrows-rotate" value="دائماً محدث"
+        label="أحدث الاتجاهات وأفضل الممارسات">
+      </app-stat-card>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<section class="team-section py-5" dir="rtl">
+
+  <div class="container">
+
+    <!-- Section Header -->
+
+    <div class="team-header text-center mb-5">
+
+      <span class="team-badge">
+        <i class="fa-solid fa-circle"></i>
+        فريقنا
+      </span>
+
+      <h2>تعرف على كتابنا</h2>
+
+      <p>
+        فريقنا من المصورين والكتاب ذوي الخبرة
+        شغوفون بمشاركة معرفتهم مع المجتمع.
+      </p>
+
+    </div>
+
+    <!-- Authors -->
+
+    <div class="row g-4 px-5">
+
+      @for (a of authors; track a.name) {
+
+      <div class="col-12 col-md-6 col-lg-4">
+
+        <div class="author-card text-center h-100">
+
+          <!-- Author Image -->
+
+          <div class="avatar-wrapper position-relative">
+
+            <img [src]="a.avatar" [alt]="a.name" class="author-img rounded-circle">
+
+            <span class="verified-icon">
+              <i class="fa-solid fa-check"></i>
+            </span>
+
+          </div>
+
+          <!-- Author Information -->
+
+          <h4>{{ a.name }}</h4>
+
+          <p class="author-role">{{ a.role }}</p>
+
+          <!-- Social Icons -->
+
+          <div class="social-icons d-flex
+                        justify-content-center gap-3">
+
+            <span>
+              <i class="fa-brands fa-x-twitter"></i>
+            </span>
+
+            <span>
+              <i class="fa-brands fa-github"></i>
+            </span>
+
+            <span>
+              <i class="fa-brands fa-linkedin"></i>
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      }
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+<section class="contact-section text-center py-5" dir="rtl">
+
+  <div class="container py-4">
+
+    <h2>لديك أسئلة؟ دعنا نتحدث!</h2>
+
+    <p class="mx-auto my-4">
+      نحب أن نسمع منك. سواء كان لديك سؤال حول محتوانا،
+      أو تريد المساهمة، أو تريد فقط إلقاء التحية،
+      لا تتردد في التواصل.
+    </p>
+
+    <div class="d-flex justify-content-center
+                align-items-center flex-wrap gap-3 mt-4">
+
+      <a href="mailto:hello@example.com" routerLink="blog" class="btn contact-btn">
+
+        <i class="fa-regular fa-envelope ms-2"></i>
+        تواصل معنا
+
+      </a>
+
+      <a [routerLink]="['/blog']" class="btn articles-btn">
+    تصفح المقالات
+</a>
+
+    </div>
+
+  </div>
+
+</section>

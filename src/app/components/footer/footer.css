@@ -1,0 +1,153 @@
+
+
+a {
+    color: #737373;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+
+
+li a {
+    color: #737373;
+    text-decoration: none;
+    display: inline-block;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+li a::before {
+    content: ">";
+    display: inline-block;
+    color: #B05001;
+    opacity: 0;
+    margin-left: 8px;
+    transform: translateX(8px);
+    transition: all 0.3s ease;
+}
+
+li a:hover {
+    color: #B05001;
+    transform: translateX(-10px);
+}
+
+li a:hover::before {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+
+
+.footer {
+    background-color: #0B0B0A;
+    color: #737373;
+    padding-top: 75px;
+}
+
+/* Logo */
+.ico .logo {
+    background-color: #E85C00;
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    box-shadow: 0 5px 25px #e85c0040;
+}
+
+/* Footer headings */
+.footer-title {
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.footer-title::before {
+    content: "";
+    display: inline-block;
+    width: 40px;
+    height: 2px;
+    background-color: #ff9500;
+    margin-left: 12px;
+    vertical-align: middle;
+}
+
+/* Paragraph */
+.asasa p {
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+/* Lists */
+.footer ul li {
+    margin-bottom: 20px;
+}
+
+/* Social icons */
+.social-icon {
+    width: 52px;
+    height: 52px;
+    background-color: #171717;
+    border: 1px solid #292929;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #737373;
+    font-size: 24px;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #E85C00;
+    border-color: #E85C00;
+    transform: translateY(-5px);
+}
+
+/* Subscribe */
+.stay input {
+    width: 100%;
+    background-color: #171717;
+    border: 1px solid #292929;
+    border-radius: 15px;
+    padding: 15px 20px;
+    color: white;
+    margin: 15px 0;
+    outline: none;
+}
+
+.stay input:focus {
+    border-color: #E85C00;
+}
+
+.stay button {
+    width: 100%;
+    background: linear-gradient(90deg, #ff7800, #E85C00);
+    color: white;
+    border-radius: 50px;
+    padding: 15px;
+    font-weight: bold;
+}
+
+.stay button:hover {
+    background-color: #E85C00;
+    color: white;
+}
+
+/* Bottom section */
+.footer-bottom {
+    border-top: 1px solid #292929;
+    margin-top: 80px;
+    padding: 35px 0;
+    font-size: 14px;
+}
+
+.footer-bottom a:hover {
+    color: #E85C00;
+}

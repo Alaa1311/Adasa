@@ -1,0 +1,280 @@
+.hero {
+    background-color: #0A0A0A;
+
+    .hero-title {
+        font-size: clamp(40px, 6vw, 70px);
+        font-weight: 400;
+
+        span {
+            background: linear-gradient(90deg, #FFB000, #E85C00);
+            background-clip: text;
+
+            color: transparent;
+        }
+    }
+
+    .hero-description {
+        font-size: clamp(25px, 3.2vw, 30px);
+        color: #797674;
+
+    }
+
+
+    .explore-btn {
+        background-color: #f7650b;
+        color: white;
+        padding: 18px 35px;
+        border-radius: 50px;
+        font-size: 18px;
+        font-weight: 700;
+    }
+
+    .explore-btn:hover {
+        background-color: #e85c00;
+        color: white;
+    }
+
+    .about-btn {
+        border-radius: 50px;
+        padding: 18px 35px;
+        color: #797674;
+        border-color: #797674;
+    }
+
+    .about-btn:hover {
+        background-color: #f7650b;
+        color: #f7650b;
+        background-color: #e85d0035;
+    }
+}
+
+ 
+.hero-stats {
+    .stat-card {
+        background: linear-gradient(90deg, #FFB000, #E85C00);
+        background-clip: text;
+
+        color: transparent;
+
+       
+    }
+   .card1 {
+    background-color: rgba(255, 255, 255, 0.442);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+
+    width: 100%;
+    min-height: 118px;
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    transition: all 0.3s ease;
+}
+
+.card1 i {
+    color: #ff6500;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.card1 h3 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 5px;
+
+    background: linear-gradient(90deg, #ff7800, #ffb000);
+    background-clip: text;
+    color: transparent;
+}
+
+.card1 p {
+    color: #737373;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.card1:hover {
+  scale: 1.1  1.1;
+}
+}
+
+
+.grid-background {
+    background-color: #0b0b0b;
+
+    background-image:
+        linear-gradient(#ffffff0d 1px, transparent 1px),
+        linear-gradient(90deg, #ffffff0d 1px, transparent 1px),
+        radial-gradient(
+            ellipse at 30% 40%,
+            #ff66001a,
+            transparent 60%
+        );
+
+    background-size:
+        60px 60px,
+        60px 60px,
+        100% 100%;
+}
+
+
+.choosen_articals{
+ background-color: #0A0A0A;
+
+ .text{
+    h2{
+        color: white;
+        font-size: 48px;
+        font-weight: 700;
+    }
+    p{
+        color: #a1a0a0eb;
+     
+        font-size: 18px;
+    }
+    
+ }
+}
+.b2{
+       background-image: linear-gradient(#F64D00, #FF6600);
+        color: white;
+        width: 120px;
+        padding: 5px;
+        text-align: center;
+        border-radius: 4px;
+    }
+ 
+   .b2 span {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.b2:hover span {
+    transform: translateX(-10px);
+} 
+.article-card {
+    background-color: #171717;
+    border: 1px solid #292929;
+    border-radius: 24px;
+    color: white;
+    overflow: hidden;
+    transition: border-color 0.3s ease;
+}
+
+.article-card .row {
+    min-height: 350px;
+}
+
+.image-box {
+    overflow: hidden;
+}
+
+.article-image {
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.article-card .card-body {
+    padding: 35px;
+}
+
+.card-title {
+    font-size: clamp(22px, 2.5vw, 32px);
+    font-weight: 700;
+    line-height: 1.6;
+    transition: color 0.3s ease;
+}
+
+.card-text {
+    color: #a3a3a3;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Featured Badge */
+
+.featured {
+    top: 16px;
+    right: 16px;
+    background: linear-gradient(90deg, #FF6500, #FFB000);
+    color: white;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-weight: 700;
+}
+
+/* Category */
+
+.category {
+    background-color: #ff65001a;
+    border: 1px solid #ff650033;
+    color: #ff6500;
+    padding: 5px 14px;
+    border-radius: 30px;
+}
+
+.read-time {
+    color: #737373;
+    font-size: 14px;
+}
+
+/* Author */
+
+.author-image {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border: 2px solid #383838;
+}
+
+.card-body small {
+    color: #737373;
+}
+
+/* Read More */
+
+.read-more {
+    color: #ff6500;
+    text-decoration: none;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.read-more i {
+    margin-right: 8px;
+    transition: transform 0.3s ease;
+}
+
+/* Hover Effects */
+
+.article-card:hover {
+    border-color: #ff6500;
+}
+
+.article-card:hover .article-image {
+    transform: scale(1.05);
+}
+
+.article-card:hover .card-title {
+    color: #ff6500;
+}
+
+.article-card:hover .read-more i {
+    transform: translateX(-5px);
+}
+
+/* Mobile */
+
+@media (max-width: 991px) {
+    .image-box {
+        height: 250px;
+    }
+
+    .article-card .card-body {
+        padding: 20px;
+    }
+}

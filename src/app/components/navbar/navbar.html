@@ -1,0 +1,71 @@
+
+<nav class="navbar navbar-expand-lg adasa-navbar" dir="rtl">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center gap-3 m-0"   routerLink="home"
+        >
+
+      <img src="assets/images/Photography Logo.png"
+           alt="Adasa Logo"
+           class="navbar-logo">
+
+      <div class="brand-text">
+        <h5 class="mb-1">عدسة</h5>
+        <p class="mb-0">عالم التصوير الفوتوغرافي</p>
+      </div>
+
+    </a>
+
+    <!-- Mobile toggle -->
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarContent"
+            aria-controls="navbarContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarContent">
+
+      <!-- Center Links -->
+      <ul class="navbar-nav nav-links mx-auto mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="home" routerLinkActive="active" >
+            الرئيسية
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="blog"  routerLinkActive="active" >
+            المدونة
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="about"  routerLinkActive="active" >
+            من نحن
+          </a>
+        </li>
+
+      </ul>
+
+      <!-- Search and Button -->
+      <div class="nav-actions d-flex align-items-center gap-4">
+
+        <button class="search-btn" type="button"
+                aria-label="بحث">
+          <i class="bi bi-search"></i>
+        </button>
+
+        <a routerLink="/blog" class="start-btn">
+          ابدأ القراءة
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+</nav>

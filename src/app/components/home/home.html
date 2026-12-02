@@ -1,0 +1,172 @@
+<section class="hero text-center  " dir="rtl">
+  <div class="  ">
+
+    <app-main badge="مرحباً بك في عدسة" title="اكتشف" highlight="فن" subtitle="التصوير الفوتوغرافي"
+      description="انغمس في أسرار المحترفين ونصائح عملية لتطوير مهاراتك في التصوير.">
+
+
+ <!-- Buttons -->
+    <div class="hero-buttons d-flex justify-content-center
+                align-items-center flex-wrap gap-3 my-5">
+
+      <a routerLink="/blog" class="btn explore-btn">
+        استكشف المقالات
+        <i class="fa-solid fa-arrow-left me-2"></i>
+      </a>
+
+      <a routerLink="/about" class="btn about-btn">
+        <i class="fa-solid fa-circle-info ms-2"></i>
+        اعرف المزيد
+      </a>
+
+    </div>
+
+
+
+    <!-- Statistics -->
+
+     <div class="row justify-content-center g-3 hero-stats">
+
+    <app-stat-card
+        class="col-6 col-md-3 col-lg-2"
+        icon="fa-regular fa-newspaper"
+        value="+50"
+        label="مقالة">
+    </app-stat-card>
+
+    <app-stat-card
+        class="col-6 col-md-3 col-lg-2"
+        icon="fa-solid fa-users"
+        value="+10ألف"
+        label="قارئ">
+    </app-stat-card>
+
+    <app-stat-card
+        class="col-6 col-md-3 col-lg-2"
+        icon="fa-solid fa-folder-open"
+        value="4"
+        label="تصنيفات">
+    </app-stat-card>
+
+    <app-stat-card
+        class="col-6 col-md-3 col-lg-2"
+        icon="fa-solid fa-pen-nib"
+        value="6"
+        label="كاتب">
+    </app-stat-card>
+
+</div>
+    </app-main>
+   
+    
+ 
+    
+  </div>
+</section>
+
+
+
+<section class="choosen_articals p-5">
+  <div class="container">
+    <div class="row">
+      <app-button> <span class="mx-3"> مميز </span></app-button>
+
+      <div class="d-flex justify-content-between align-items-end b">
+        <div class="text">
+          <h2>مقالات مختارة</h2>
+          <p>محتوى منتقى لبدء رحلة تعلمك</p>
+        </div>
+        <div class="b2 "> عرض الكل
+          <span> ></span>
+        </div>
+
+      </div>
+      <div class="cards">
+        <div class="container">
+          @for (p of posts.slice(0, 3); track p.id) {
+
+          <div class="card article-card mb-4" dir="rtl">
+
+            <div class="row g-0">
+
+              <!-- Image -->
+              <div class="col-12 col-md-6 position-relative image-box">
+
+                <img [src]="p.image" [alt]="p.title" class="article-image w-100 h-100">
+
+
+              </div>
+
+              <!-- Content -->
+              <div class="col-12 col-md-6">
+
+                <div class="card-body h-100 d-flex flex-column">
+
+                  <div class="d-flex align-items-center gap-3 mb-3">
+
+                    <span class="category">
+                      {{p.category}}
+                    </span>
+
+                    <span class="read-time">
+                      <i class="fa-regular fa-clock"></i>
+                      {{p.readTime}}
+                    </span>
+
+                  </div>
+
+                  <h5 class="card-title">
+                    {{p.title}}
+                  </h5>
+
+                  <p class="card-text">
+                    {{p.excerpt}}
+                  </p>
+
+                  <!-- Bottom Content -->
+                  <div class="d-flex justify-content-between
+                        align-items-center mt-auto pt-4">
+
+                    <!-- Author -->
+                    <div class="d-flex align-items-center gap-2">
+
+                      <img [src]="p.author.avatar" [alt]="p.author.name" class="author-image rounded-circle">
+
+                      <div>
+                        <h6 class="mb-1">{{p.author.name}}</h6>
+                        <small>{{p.date}}</small>
+                      </div>
+
+                    </div>
+
+                    <a class="read-more">
+                      اقرأ المقال
+                      <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<section class="categores">
+
+  <app-categories>
+
+  </app-categories>
+
+</section>

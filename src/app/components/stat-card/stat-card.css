@@ -1,0 +1,53 @@
+ 
+ 
+    .stat-card {
+        background: linear-gradient(90deg, #ffae0086, #e85d0069);
+        background-clip: text;
+
+        color: transparent;
+
+       
+    }
+   .card1 {
+    background-color: rgba(255, 255, 255, 0.442);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+
+    width: 100%;
+    min-height: 118px;
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    transition: all 0.3s ease;
+}
+
+.card1 i {
+    color: #ff6500;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.card1 h3 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 5px;
+
+    background: linear-gradient(90deg, #ff7800, #ffb000);
+    background-clip: text;
+    color: transparent;
+}
+
+.card1 p {
+    color: #737373;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.card1:hover {
+  scale: 1.1  1.1;
+}
+ 

@@ -1,0 +1,22 @@
+.welcome-badge {
+
+    border: #db6714b7 2px solid;
+    border-radius: 19px;
+   
+    color: white;
+
+    .dot {
+        width: 7px;
+        height: 7px;
+
+        border-radius: 50%;
+        background-color: #DB6614;
+    }
+
+    .small-dot {
+        width: 5px;
+        height: 5px;
+
+    }
+
+}

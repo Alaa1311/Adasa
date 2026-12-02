@@ -1,0 +1,123 @@
+<section class="head">
+  <app-main badge="مدونتنا" title="استكشف" highlight="مقالاتنا"
+    description="اكتشف الدروس والرؤى وأفضل الممارسات للتطوير الحديث">
+  </app-main>
+</section>
+<section class="filter-section py-3" dir="rtl">
+<div class="container">
+  
+ 
+
+    <div class="d-flex flex-column flex-lg-row
+                justify-content-between align-items-center gap-3">
+
+      <!-- Search -->
+      <div class="search-box position-relative">
+
+        <input type="search" class="form-control" placeholder="ابحث في المقالات...">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+      </div>
+
+      <!-- Categories -->
+      <ul class="nav nav-pills gap-2">
+
+        @for (c of categories; track c) {
+
+        <li class="nav-item">
+
+          <button class="nav-link" [class.active]="selectedCategory === c" (click)="filterPosts(c)">
+
+            {{c}}
+
+          </button>
+
+        </li>
+
+        }
+
+      </ul>
+
+    </div>
+
+  </div>
+</section>
+<section class="cards py-5" dir="rtl">
+
+  <div class="container">
+
+    <p class="text-white mb-4">
+      عرض {{ filteredPosts.length }} مقالات
+    </p>
+
+    <div class="row g-5">
+
+      @for (p of filteredPosts|paginate:{
+         itemsPerPage: 6,
+    currentPage: page
+      }; track p.id) {
+
+      <div class="col-12 col-md-6 col-lg-4">
+
+        <div class="card h-100">
+
+          <div class="image-wrapper">
+            <img [src]="p.image" class="card-img-top" [alt]="p.title">
+          </div>
+
+          <div class="card-body">
+
+            <span>{{ p.category }}</span>
+
+            <p>{{ p.readTime }} • {{ p.date }}</p>
+
+            <h5 class="card-title">
+              {{ p.title }}
+            </h5>
+
+            <p class="card-text">
+              {{ p.excerpt }}
+            </p>
+
+            <hr>
+
+            <div class="d-flex align-items-center gap-2">
+
+              <img [src]="p.author.avatar" class="rounded-circle" width="40" height="40">
+
+              <div>
+                <h6>{{ p.author.name }}</h6>
+                <small>{{ p.author.role }}</small>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      } @empty {
+
+      <p class="text-center text-white">
+        لا توجد مقالات
+      </p>
+
+      }
+
+    </div>
+    <div class="d-flex justify-content-center mt-5">
+
+    <pagination-controls
+        (pageChange)="page = $event"
+        previousLabel=""
+        nextLabel="">
+    </pagination-controls>
+
+</div>
+
+  </div>
+
+</section>
